@@ -3,6 +3,8 @@
   <PropertyGroup>
     <TargetFrameworks>net472;net8.0-windows</TargetFrameworks>
     <OutputType>Library</OutputType>
+    <!-- The .resx designer classes look up "NUglify.Strings" / "NUglify.ManifestStrings" -->
+    <RootNamespace>NUglify</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>

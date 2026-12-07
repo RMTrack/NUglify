@@ -396,7 +396,7 @@ namespace NUglify
 
                     // get the string content of the element and add it to the dictionary
                     // using the target config as the key (or an empty string if there was no target)
-                    var arguments = reader.ReadContentAsString();
+                    var arguments = reader.ReadElementContentAsString();
                     configDictionary[targetConfiguration ?? string.Empty] = arguments;
                     break;
                 }
